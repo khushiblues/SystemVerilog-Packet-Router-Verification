@@ -5,7 +5,6 @@ SystemVerilog testbench that verifies a packet router using unpacked arrays and 
 
 > A testbench that checks whether a packet router sends every packet to the right place, and proves it can catch a faulty one.
 
-**Status:** Project Based Learning (PBL) lab work | B.Tech Electronics Engineering
 
 ## Overview
 
